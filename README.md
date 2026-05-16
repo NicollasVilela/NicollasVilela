@@ -1,16 +1,30 @@
-## Hi there 👋
+Full Stack Developer
+Building APIs, automation systems, mobile applications and data-driven solutions using Python.
 
-<!--
-**NicollasVilela/NicollasVilela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
 
-Here are some ideas to get you started:
+* Python
+* FastAPI
+* Django
+* React.js
+* PostgreSQL
+* Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+* 📦 Smart Stock Management
+* 📲 WhatsApp Notification API
+* 🤖 Predictive Demand Engine
+* 👥 Customer CRM System
+
+## Current Focus
+
+* Backend Engineering
+* Scalable APIs
+* AI Integrations
+* Software Architecture
+
+## Contact
+
+* LinkedIn: linkedin.com/in/nicollasvilela2760
+* Email: [nicollasgvilela@hotmail.com](mailto:nicollasgvilela@hotmail.com)
