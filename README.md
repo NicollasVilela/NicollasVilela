@@ -1,30 +1,25 @@
-Full Stack Developer
-Building APIs, automation systems, mobile applications and data-driven solutions using Python.
+### Olá, eu sou o Nicollas 👋
 
-## Tech Stack
+Desenvolvedor Full Stack em Niterói/RJ. Trabalho com **Python, TypeScript e React Native**, do backend ao app e ao deploy.
 
-* Python
-* FastAPI
-* Django
-* React.js
-* PostgreSQL
-* Docker
+- 💼 Na **Total Sistemas do Brasil**, desenvolvo apps em React Native para celular, tablet e quiosques de autoatendimento (com pagamento integrado e modo offline), APIs em FastAPI e NestJS, e cuido do deploy em containers Docker nos servidores Linux de produção.
+- 🤖 Estudo e aplico IA: RAG com embeddings e bancos vetoriais, além de assistentes de IA no dia a dia de desenvolvimento.
+- 🎓 Cursando Sistemas de Informação na Universidade La Salle (RJ).
 
-## Featured Projects
+O código do trabalho é privado. Os repositórios públicos aqui são projetos pessoais e de estudo.
 
-* 📦 Smart Stock Management
-* 📲 WhatsApp Notification API
-* 🤖 Predictive Demand Engine
-* 👥 Customer CRM System
+### Stack
 
-## Current Focus
+**Backend:** Python · FastAPI · NestJS · Prisma · PostgreSQL · Redis
+**Frontend e mobile:** React · React Native · TypeScript
+**Infra:** Docker · Nginx · Linux · SSH
+**Qualidade:** Pytest · Swagger · Clean Architecture
 
-* Backend Engineering
-* Scalable APIs
-* AI Integrations
-* Software Architecture
+### Projetos em destaque
 
-## Contact
+- 📦 [**Estoque Inteligente**](https://github.com/NicollasVilela/smart-stock-management): API FastAPI + PostgreSQL com painel React, testes com Pytest e CI no GitHub Actions
+- 📲 [**API de Notificações WhatsApp**](https://github.com/NicollasVilela/whatsapp-notif-api): processamento de eventos pendentes e envio de mensagens via API, com modo simulado
 
-* LinkedIn: linkedin.com/in/nicollasvilela2760
-* Email: [nicollasgvilela@hotmail.com](mailto:nicollasgvilela@hotmail.com)
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/nicollasvilela27607275) · nicollasgvilela@hotmail.com
