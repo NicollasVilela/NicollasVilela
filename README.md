@@ -10,10 +10,10 @@ O código do trabalho é privado. Os repositórios públicos aqui são projetos 
 
 ### Stack
 
-**Backend:** Python · FastAPI · NestJS · Prisma · PostgreSQL · Redis
-**Frontend e mobile:** React · React Native · TypeScript
-**Infra:** Docker · Nginx · Linux · SSH
-**Qualidade:** Pytest · Swagger · Clean Architecture
+- **Backend:** Python · FastAPI · NestJS · Prisma · PostgreSQL · Redis
+- **Frontend e mobile:** React · React Native · TypeScript
+- **Infra:** Docker · Nginx · Linux · SSH
+- **Qualidade:** Pytest · Swagger · Clean Architecture
 
 ### Projetos em destaque
 
